@@ -1,0 +1,53 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool: N/A
+Prompt: N/A
+Used in: N/A
+Changes: N/A
+
+AI-GENERATED MEDIA
+------------------
+File: wideawake.jpeg and wideawake.mp3
+Tool: Suno AI
+Prompt: "Upbeat pop, energetic vocals, electric guitar, fast tempo"
+
+File: an-office-with-many-plants-on-desks-and-laptops.png
+Tool: Canva AI
+Prompt: "An office with many plants on desks and laptops near windows and natural sunlight."
+
+File: a-panda-is-sitting-in-a-chair-and-a-table-in-front.png
+Tool: Canva AI
+Prompt: "A panda is sitting in a chair and has a table in front inside a restaurant."
+
+File: garden-with-green-red-blue-and-yellow-flowers.png
+Tool: Canva AI
+Prompt: "A garden with green, red, blue, and yellow flowers with wooden benches."
+
+MEDIA SOURCES
+-------------
+What it is: A landscape image with a sunset and ocean.
+  File: sunsetpicture.jpg
+  Source: Photo by LEPTA STUDIO from Pexels
+  URL: https://www.pexels.com/photo/view-of-sunset-over-a-sea-14779115/
+  License: Pexels License
+
+What it is: A landscape image and video with mountains and a river
+  File: introlandscape.png and marinavelasquezalvarezvideo.mp4
+  Source: Hassas_Arts from pixabay
+  URL: https://pixabay.com/videos/mountains-nature-landscape-clouds-48873/
+  License: pixabay Content License
+
+Font
+  Name: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif
+  Source: N/A
+  URL: N/A
+  License: N/A
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
